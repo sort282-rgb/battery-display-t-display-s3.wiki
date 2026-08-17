@@ -2,7 +2,7 @@
 
 This Wiki explains how to install and use the independent LILYGO T-Display-S3 wireless monitor for Battery Emulator.
 
-![Battery Emulator dashboard](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/dashboard.jpg)
+![Battery Emulator dashboard](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/dashboard-cropped.jpg)
 
 ## Overview
 
@@ -16,31 +16,39 @@ This community project is an optional external monitor. It does not modify Batte
 - USB-C data cable
 - A Battery Emulator device configured to transmit the supported ESP-NOW data
 
+## Where to buy
+
+- [LILYGO official store](https://lilygo.cc/products/t-display-s3)
+- [AliExpress — LILYGO T-Display-S3](https://www.aliexpress.com/wholesale?SearchText=LILYGO%20T-Display-S3)
+- [Amazon — LILYGO T-Display-S3](https://www.amazon.com/dp/B09J112YR7)
+
+Choose the 1.9-inch ST7789 T-Display-S3 and confirm the board variant with the seller before ordering.
+
 ## Screen overview
 
 ### Main dashboard
 
 SOC, power, current, pack voltage, cell delta and temperature.
 
-![Main dashboard](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/dashboard.jpg)
+![Main dashboard](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/dashboard-cropped.jpg)
 
 ### Capacity and cell data
 
 Minimum and maximum cell voltage, remaining energy, total energy, SOH and charge/discharge counters.
 
-![Capacity screen](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/capacity.jpg)
+![Capacity screen](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/capacity-cropped.jpg)
 
 ### System diagnostics
 
 Wi-Fi status, Battery CAN status, inverter CAN status and last-reset information.
 
-![System diagnostics](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/system-status.jpg)
+![System diagnostics](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/system-status-cropped.jpg)
 
 ### Cell-voltage graph
 
 Graphical overview of all cell voltages with highlighted minimum and maximum cells and the voltage delta.
 
-![Cell graph](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/cell-graph.jpg)
+![Cell graph](https://raw.githubusercontent.com/sort282-rgb/battery-display-t-display-s3/main/docs/images/cell-graph-cropped.jpg)
 
 ## Web installation
 
@@ -105,3 +113,4 @@ Use **Update firmware** for routine updates. **Factory install** intentionally r
 ## Disclaimer
 
 This is an independent community project and is not an official part of Battery Emulator. Verify the displayed values against the Battery Emulator interface before relying on them for diagnostics.
+
